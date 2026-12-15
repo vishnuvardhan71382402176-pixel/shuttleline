@@ -1,0 +1,6 @@
+{
+  "name": "ShuttleLine — Badminton Tournaments & Live Score Tracker",
+  "description": "Live badminton tournament scoreboard, interactive BWF umpire scoring, elimination brackets, and detailed player profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
